@@ -1,4 +1,4 @@
-
+Experience dandy's world like never before with smart Scripts for dandy's world, the #1 Script. Includes no clip and custom skins for unbeatable
 
 
 
